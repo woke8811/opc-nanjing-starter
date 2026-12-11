@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPC 黑客松 · 我的 Demo</title>
+  </head>
+  <body>
+    <header>
+      <h1 id="app-title">我的 Demo</h1>
+      <p class="sub">48 小时，从 0 到 X —— 把标题换成你的产品名，开始写。</p>
+    </header>
+    <main>
+      <section>
+        <h2>快速上手</h2>
+        <ol>
+          <li>改 <code>index.html</code> 里的标题</li>
+          <li>在 <code>src/main.js</code> 里写你的逻辑</li>
+          <li>需要表格 → <code>src/components/DataTable.js</code>；需要表单 → <code>src/components/Form.js</code>；需要存数据 → <code>src/lib/storage.js</code></li>
+        </ol>
+      </section>
+      <section>
+        <h2>数据表</h2>
+        <div id="table"></div>
+      </section>
+      <section>
+        <h2>表单（自动存本地）</h2>
+        <div id="form"></div>
+        <p id="form-status" class="muted"></p>
+      </section>
+    </main>
+    <footer class="muted">软件谷首届 OPC 黑客松 · 南京 · 2026-12-19 — 20</footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
