@@ -1,0 +1,15 @@
+:root { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #1a1a1a; background: #fafafa; }
+body { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+header h1 { margin: 0 0 4px; font-size: 28px; }
+.sub { color: #666; margin: 0 0 24px; }
+section { background: #fff; border: 1px solid #e5e5e5; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+h2 { font-size: 18px; margin: 0 0 12px; }
+.muted { color: #888; font-size: 13px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #eee; }
+th { cursor: pointer; user-select: none; }
+th:hover { color: #2563eb; }
+label { display: block; font-size: 14px; margin-bottom: 10px; }
+input, textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 8px; border: 1px solid #ccc; border-radius: 8px; font: inherit; }
+button { padding: 8px 16px; border: 0; border-radius: 8px; background: #2563eb; color: #fff; font: inherit; cursor: pointer; }
+button:hover { background: #1d4ed8; }
