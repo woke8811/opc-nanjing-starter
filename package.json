@@ -1,0 +1,1 @@
+{"description":"48小时黑客松极简启动模板 — 软件谷首届 OPC 黑客松（南京）","devDependencies":{"vite":"^6.0.0"},"name":"opc-nanjing-starter","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"0.1.0"}
